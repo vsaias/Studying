@@ -7,14 +7,14 @@ When dealing with errors that happen at **run-time**, appropriate and specific i
 In programming, an exceptional condition is an **unexpected or abnormal event** that happens during **run-time**, disrupting the program's normal flow of instructions. 
 
 In other words, exceptional conditions are problems that prevent the continuation of the current method or scope. 
-
+`
 * Note: **Errors** refer to critical problems only, such as running out of memory or infinite recursion. Exceptional conditions *can* result in a program error, **but not always.**
 
 ## Exceptions as Throwable `Objects`
 In certain languages such as Java, exceptional condition handling can be done through instances of `Throwable` `Exception object`s, which contain details about what went wrong. 
 
 Example 1:
-```
+```java
 static void checkAge(int age) {
     if (age < 18) {
         throw new ArithmeticException("Access Denied - Too young!")
@@ -81,7 +81,7 @@ To create a custom `Exception` object, simply create a new class that `extends E
 - `StackTraceElement[] getStackTrace()`
 
 Example 2:
-```
+```java
 class simpleException extends Exception {}
 
 public class InheritingExceptions {
@@ -107,7 +107,7 @@ public class InheritingExceptions {
 ```
 
 Code Output:
-```
+```bash
 Throw SimpleException from f()
 Caught it!
 ```

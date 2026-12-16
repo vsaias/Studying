@@ -36,7 +36,7 @@ Also, take into consideration any **hidden** software **dependencies** and **edg
 Thankfully, there are step-by-step methods we can follow that make software testing more approachable and organized. 
 
 # Methods of Software Testing
-"Software testing can be classified based on execution approach, testing objectives, knowledge of internal implementation, and testing levels." [[GeeksforGeeks]](https://www.geeksforgeeks.org/software-testing/software-testing-basics/)
+"Software testing can be classified based on execution approach, testing objectives, knowledge of internal implementation, and testing levels." [GeeksforGeeks](https://www.geeksforgeeks.org/software-testing/software-testing-basics/)
 
 # *How* to Start Testing
 There are two fundamental ways you can test a software:
@@ -85,9 +85,9 @@ During the **early design phase** (requirements and planning) of your software.
 ### Partition Testing (Applicable to Black or White Box Testing)
 - Testing input space is separated into "partitions", whose union is the entire space.
 - Test cases are developed for each 'partition' seperately.
-- partitions derived from specifications, code structure, or data types.
+- partitions derived from specifications, code structure, o`r data types.
     - **Example:** `int a; a > 18 && a <= 30` What are the partition spaces of `a`?
-        - Partition 1: Valid range of `a`: [19, 30], a is an integer.
+        - Partition 1: Valid range of `a`: `[19, 30]`, a is an integer.
         - Partion 2: Lower Bound, Invalid values of `a`: (-inf, 18]
         - Partion 3: Upper Bound, Invalid values of `a`: (30, inf]
 

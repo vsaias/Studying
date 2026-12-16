@@ -22,3 +22,19 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+
+# Ignore workspace state (open tabs, cursor positions, window sizes)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Ignore search and graph view cache
+.obsidian/graph.json
+.obsidian/cache
+
+# Ignore community plugin local data/caches
+.obsidian/plugins/*/data.json
+
+# Ignore OS-generated files
+.DS_Store
+Thumbs.db

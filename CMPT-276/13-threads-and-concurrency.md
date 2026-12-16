@@ -29,7 +29,7 @@ One worker is responsible for packaging items, another has to load packages into
 
 ## Other Thread/Concurrency Must-Knows
 * All active threads execute **concurrently** and run separately
-* Memory is shared and accessed simultanously by threads/CPUs/cores
+* Memory is shared and accessed simultaneously by threads/CPUs/cores
 
 ## Defining and Starting a Thread [2 Options]
 
